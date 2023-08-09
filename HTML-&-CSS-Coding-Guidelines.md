@@ -250,7 +250,7 @@ If a single value contains any spaces, that value must be enclosed within double
 font-family: "Lucida Grande", Helvetica, sans-serif;
 ```
 
-##Colors
+## Colors
 When denoting color using hexadecimal notation, use all capital letters. Both three-digit and six-digit hexadecimal notation are acceptable; if it’s possible to specify the desired color using three-digit hexadecimal notation, do so as you’ll save the end-user a few bytes of download time.
 
 ```
