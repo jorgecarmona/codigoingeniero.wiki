@@ -34,9 +34,8 @@ The subject contains a succinct description of the change:
 * Don’t capitalize the first letter of any word
 * No dot (.) at the end
 
-#### Commit naming examples
+### Commit naming examples
 ```
 docs(changelog): update changelog to beta 5
-
 feature(login): add validation to login fields
 ```
