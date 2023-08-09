@@ -101,4 +101,40 @@ JavaScript files should have a .js extension.
 See more about [SEMANTIC ELEMENTS](https://codigoingeniero.com/html-semantico/).
 
 # CSS Guidelines
-* Use external CSS files to separate style from structure.
+This document defines formatting and style rules for HTML and CSS. It aims at improving collaboration, code quality, and enabling supporting infrastructure. It applies to raw, working files that use HTML and CSS.
+
+## Indendation
+Indent by 2 spaces at a time.
+
+Don’t use tabs or mix tabs and spaces for indentation.
+```
+<ul>
+  <li>Fantastic
+  <li>Great
+</ul>
+```
+```
+.example {
+  color: blue;
+}
+```
+## Capitalization
+Use only lowercase.
+
+All code has to be lowercase: This applies to HTML element names, attributes, attribute values (unless text/CDATA), CSS selectors, properties, and property values (with the exception of strings).
+```
+<!-- Not recommended -->
+<A HREF="/">Home</A>
+```
+```
+<!-- Recommended -->
+<img src="google.png" alt="Google">
+```
+```
+/* Not recommended */
+color: #E5E5E5;
+```
+```
+/* Recommended */
+color: #e5e5e5;
+```
