@@ -94,9 +94,18 @@ JavaScript files should have a .js extension.
 
 ## Structure your HTML with appropriate semantic elements
 ### What are Semantic Elements?
-* A semantic element clearly describes its meaning to both the browser and the developer.
-* Examples of non-semantic elements: <div> and <span> - Tells nothing about its content.
-* Examples of semantic elements: <form>, <table>, and <article> - Clearly defines its content.
+A semantic element clearly describes its meaning to both the browser and the developer.
+
+Examples of non-semantic elements: Tells nothing about its content.
+```
+<div> and <span>
+```
+
+Examples of semantic elements: Clearly defines its content.
+```
+<form>, <table>, and <article>
+```
+
 
 See more about [SEMANTIC ELEMENTS](https://codigoingeniero.com/html-semantico/).
 
@@ -152,12 +161,13 @@ ID names should be in `lowerCamelCase`.
 
 ```
 #pageContainer {
-Class names should be in `kebab-case`
 ```
+Class names should be in `kebab-case`
+
 ```
 .my-class-name {
-HTML elements should be in `lowercase`.
 ```
+HTML elements should be in `lowercase`.
 ```
 body, div {
 ```
