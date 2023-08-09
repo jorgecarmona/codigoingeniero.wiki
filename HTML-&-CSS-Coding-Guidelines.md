@@ -249,3 +249,25 @@ If a single value contains any spaces, that value must be enclosed within double
 ```
 font-family: "Lucida Grande", Helvetica, sans-serif;
 ```
+
+##Colors
+When denoting color using hexadecimal notation, use all capital letters. Both three-digit and six-digit hexadecimal notation are acceptable; if it’s possible to specify the desired color using three-digit hexadecimal notation, do so as you’ll save the end-user a few bytes of download time.
+
+```
+  color: #FFF;    /* Okay */
+  color: #FE9848; /* Okay */
+  color: #fff;    /* Not okay */
+```
+
+## Dimensions
+When denoting the dimensions — that is, the width or height — of an element or its margins, borders, or padding, specify the units in either em, px, or %. If the value of the width or height is 0, do not specify units.
+
+```
+  width: 12px;  /* Okay */
+  width: 12%;   /* Okay */
+  width: 12em;  /* Okay */
+  width: 12rem; /* Okay */
+  width: 0;     /* Okay */
+  width: 12;    /* Not okay */
+  width: 0px;   /* Not okay */
+```
