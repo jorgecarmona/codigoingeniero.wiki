@@ -67,9 +67,38 @@ So, try to make the title as accurate and meaningful as possible:
 ```
 <title>HTML Style Guide and Coding Conventions</title>
 ```
+## HTML Comments
+Short comments should be written on one line, like this:
+```
+<!-- This is a comment -->
+```
+Comments that spans more than one line, should be written like this:
+```
+<!--
+  This is a long comment example. This is a long comment example.
+  This is a long comment example. This is a long comment example.
+-->
+```
+Long comments are easier to observe if they are indented with two spaces.
 
-* Structure your HTML with appropriate [SEMANTIC ELEMENTS](https://codigoingeniero.com/html-semantico/).
-* Indent your code consistently for readability.
+## Loading JavaScript in HTML
+Use simple syntax for loading external scripts (the type attribute is not necessary):
+
+`<script src="myscript.js">`
+
+## File Extensions
+HTML files should have a .html extension (.htm is allowed).
+CSS files should have a .css extension.
+JavaScript files should have a .js extension.
+
+
+## Structure your HTML with appropriate semantic elements
+### What are Semantic Elements?
+* A semantic element clearly describes its meaning to both the browser and the developer.
+* Examples of non-semantic elements: <div> and <span> - Tells nothing about its content.
+* Examples of semantic elements: <form>, <table>, and <article> - Clearly defines its content.
+
+See more about [SEMANTIC ELEMENTS](https://codigoingeniero.com/html-semantico/).
 
 # CSS Guidelines
 * Use external CSS files to separate style from structure.
