@@ -201,3 +201,51 @@ div { /* Okay */
 ```
 DIV { /* Not okay */
 ```
+
+## Property-Value Pairs
+Property-value pairs should be listed starting on the line after the opening curly brace. Each pair should:
+
+* be on its own line;
+* be indented one level;
+* have a single space after the colon that separates the property name from the property value; and
+* end in a semicolon.
+
+```
+selector {
+  name: value;
+  name: value;
+}
+```
+
+Multiple property-value pairs should be listed in alphabetical order by property.
+
+### Good
+```
+/* Okay */
+body {
+  background: #000;
+  font-weight: normal;
+  width: 500px;
+}
+```
+
+### Bad
+```
+/* Not okay */
+body {
+  font-weight: normal;
+  width: 500px;
+  background: #000;
+}
+```
+
+For properties with multiple values, separate each value with a single space following the comma(s).
+```
+font-family: Helvetica, sans-serif;
+```
+
+If a single value contains any spaces, that value must be enclosed within double quotation marks.
+
+```
+font-family: "Lucida Grande", Helvetica, sans-serif;
+```
