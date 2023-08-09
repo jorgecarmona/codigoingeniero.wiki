@@ -171,3 +171,33 @@ HTML elements should be in `lowercase`.
 ```
 body, div {
 ```
+
+## Selectors
+Selectors should be on a single line, with a space after the last selector, followed by an opening brace. A selector block should end with a closing curly brace that is unindented and on a separate line. A blank line should be placed between each selector block. Selectors should never be indented.
+
+```
+selector {
+}
+```
+```
+selector {
+}
+```
+Multiple selectors should each be on a single line, with no space after each comma.
+```
+selector1,
+selector2,
+selector3,
+selector4 {
+}
+```
+When selecting HTML elements, write the selector in lowercase.
+
+### Good
+```
+div { /* Okay */
+```
+### Bad
+```
+DIV { /* Not okay */
+```
