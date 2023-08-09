@@ -100,6 +100,7 @@ JavaScript files should have a .js extension.
 
 See more about [SEMANTIC ELEMENTS](https://codigoingeniero.com/html-semantico/).
 
+
 # CSS Guidelines
 This document defines formatting and style rules for HTML and CSS. It aims at improving collaboration, code quality, and enabling supporting infrastructure. It applies to raw, working files that use HTML and CSS.
 
@@ -122,19 +123,41 @@ Don’t use tabs or mix tabs and spaces for indentation.
 Use only lowercase.
 
 All code has to be lowercase: This applies to HTML element names, attributes, attribute values (unless text/CDATA), CSS selectors, properties, and property values (with the exception of strings).
-```
-<!-- Not recommended -->
-<A HREF="/">Home</A>
-```
+
+### Good
 ```
 <!-- Recommended -->
 <img src="google.png" alt="Google">
 ```
+
+### Bad
+```
+<!-- Not recommended -->
+<A HREF="/">Home</A>
+```
+
+### Good
+```
+/* Recommended */
+color: #e5e5e5;
+```
+### Bad
 ```
 /* Not recommended */
 color: #E5E5E5;
 ```
+
+## Names & Capitalization
+ID names should be in `lowerCamelCase`.
+
 ```
-/* Recommended */
-color: #e5e5e5;
+#pageContainer {
+Class names should be in `kebab-case`
+```
+```
+.my-class-name {
+HTML elements should be in `lowercase`.
+```
+```
+body, div {
 ```
