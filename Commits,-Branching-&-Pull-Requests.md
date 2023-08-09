@@ -39,3 +39,9 @@ The subject contains a succinct description of the change:
 docs(changelog): update changelog to beta 5
 feature(login): add validation to login fields
 ```
+
+## Branching process
+### Branch naming convention
+```
+<type>/<story-number>-<feature-name>
+```
