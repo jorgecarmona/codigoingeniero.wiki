@@ -4,7 +4,6 @@ In order to improve communication, we will use the same commit naming convention
 We will be using the <a href="https://www.conventionalcommits.org/en/v1.0.0/" target="_blank">conventional commit guidelines</a>.
 
 ### Format of commit message
-
 ```
 <type>(<scope>): <subject> (ticket number)
 ```
@@ -34,3 +33,10 @@ Scope could be anything specifying place of the commit change or functionality a
 The subject contains a succinct description of the change:
 * Don’t capitalize the first letter of any word
 * No dot (.) at the end
+
+#### Commit naming examples
+```
+docs(changelog): update changelog to beta 5
+
+feature(login): add validation to login fields
+```
