@@ -23,6 +23,14 @@ We will be using the <a href="https://www.conventionalcommits.org/en/v1.0.0/" ta
 **fix**: A bug fix
 **perf**: A code change that improves performance
 **refactor**: A code change that neither fixes a bug nor adds a feature
-revert: Revert something
-style: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colors, etc.)
-test: Adding missing tests or correcting existing tests
+**revert**: Revert something
+**style**: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colors, etc.)
+**test**: Adding missing tests or correcting existing tests
+
+### SCOPE
+Scope could be anything specifying place of the commit change or functionality affected. i.e., **login**, **logout**, **changelog**.
+
+### SUBJECT
+The subject contains a succinct description of the change:
+* Don’t capitalize the first letter of any word
+* No dot (.) at the end
