@@ -32,9 +32,10 @@ Container components have the following responsibilities:
 
 Child components are exclusively View components with NO KNOWLEDGE about the business. They have the following responsibilities:
 
-    * **Presentation** 
-        * Child components are responsible for drawing UI elements along with data passed in via props
+ * **Presentation** 
+   * Child components are responsible for drawing UI elements along with data passed in via props
 
-    * **State**
-        * Child components keep very little-to-No state.
-        * Child components trigger callback functions from their parent containers when element events happen. (onClick, onChange, etc)  
+ * **State**
+   * Child components keep very little-to-No state.
+   * Child components trigger callback functions from their parent containers when element events happen. (onClick, onChange, etc)  
+    
