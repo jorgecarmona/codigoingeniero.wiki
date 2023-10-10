@@ -38,7 +38,7 @@ import './App.css';
 
 ## Description
 
-The Container Component pattern(or simply Component pattern) ensures to separate the dara fetching logic, managing state from te presentational part.
+The Container Component pattern (or simply Component pattern) ensures to separate the data fetching logic, managing state from the presentational part.
 
 The presentational part has got a dumb name, dumb component. It is because the responsibility of the presentational part is just to render the information passed to it.
 
