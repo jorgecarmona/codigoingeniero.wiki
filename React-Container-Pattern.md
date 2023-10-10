@@ -15,7 +15,7 @@ Container components have the following responsibilities:
    * **Data**
        * Use Redux slices to fetch data 
        * Manipulate/normalize data if necessary 
-       * Pass data it _children _ view components
+       * Pass data it _children_ view components
 
    * **State**
        * Keep state for _children_  controlled-components
