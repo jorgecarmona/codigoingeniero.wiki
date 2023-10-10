@@ -1,18 +1,18 @@
 # Import Statements
 
-El orden de importaciones son: 
+The order of imports is as follows: 
 
 * React 
-  *  Para poder diferenciar entre hooks de React y hooks creados por ingenieros, siempre se utilizar el namespace de React
-  *  Ejemplo: React.useState, React.useEffect, React.useRef, etc.
-* Librerias externas 
-* Componentes Customisados 
-* Imagenes
+  *  To differentiate between React hooks and hooks created by engineers, the React namespace is always used.
+  *  Example: React.useState, React.useEffect, React.useRef, etc.
+* External libraries
+* Customized Components 
+* Images
 * CSS
-* Utilerias 
-* Llamados API
+* Utilities 
+* API calls
 
-Cada uno lleva un salto de linea para separar el grupo.
+Separate the groups with a breakline.
 
 ```
 import React from 'react'
