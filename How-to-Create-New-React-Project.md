@@ -13,6 +13,8 @@
 
 `git remote add origin https://github.com/your-repositori/your-project.git`
 
+`git remote -v`
+
 `git add .`
 
 `git commit -m "first commit"`
