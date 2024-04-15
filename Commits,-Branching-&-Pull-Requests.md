@@ -14,7 +14,7 @@ We will be using the <a href="https://www.conventionalcommits.org/en/v1.0.0/" ta
 * Any line of thee commit message cannot be longer than 100 characters. This allows the message to read easier in the repository as well as by tools.
 
 ### TYPE
-* **build**: Changes that affect the build system or external dependencies (example: scropes, npm, etc)
+* **build**: Changes that affect the build system or external dependencies (example: yarn, npm, etc)
 * **ci**: Changes to our CI configuration files and script (example scopes: Circle, BrowserStack, SauceLabs)
 * **chore**: Changes which doesn’t change source code or tests e.g. changes to the build process, auxiliary tools, libraries.
 * **docs**: Documentation only changes
